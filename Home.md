@@ -44,6 +44,11 @@ This also happens with Unreal Skeletons. The skeletons don't have as many spine 
 ***
 
 ### Verifying and improving the Retargeting in Detail
+With the help of the skeleton visualization in blue adjust minor details in the posture so that the avatar's skeleton is more closely aligned with the visualization. For this, you can in- or decrease the visibility of the avatar's mesh and click on the specific bones to use a rotation gizmo on the screen. 
+For further help, an automated realignment of the skeleton is given. Once they are aligned, apply the retargeting. 
+You can then test the applied retargeting by playing an animation. 
+Should any unnatural mistakes in posture be highlighted by this, verify the correctness of the joint map of the last step. 
+Once a satisfying result is achieved, you can save the configuration in an avatar.mos file.
 
-
+<img src="https://user-images.githubusercontent.com/33396723/194890966-28a69b4c-603e-47b1-9b25-c34592b8e3b8.png" alt="Skel Config bone adjustment" width="600" />
 
